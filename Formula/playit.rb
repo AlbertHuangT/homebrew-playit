@@ -1,10 +1,10 @@
 class Playit < Formula
   desc "playit.gg tunnel client - expose self-hosted game servers to the internet"
   homepage "https://playit.gg"
-  url "https://github.com/playit-cloud/playit-agent/archive/refs/tags/v2.0.2.tar.gz"
-  sha256 "19f796aa59a9f5c4691b05b62c565df99ac9479a55a381040742d975981409a9"
+  url "https://github.com/playit-cloud/playit-agent/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "c3b1a58c638dc4a67be338418cb117b9ae28d9e9e94d7be1e943969170fce765"
   license "BSL-1.1"
-  version "2.0.2"
+  version "2.1.0"
 
   head "https://github.com/playit-cloud/playit-agent.git", branch: "master"
 
